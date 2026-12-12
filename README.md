@@ -1,0 +1,38 @@
+# OVI STYLE · the kit
+
+Ovi Demetrian's shared parts for his apps: one place where each piece lives, by name, ready to drop into any app.
+
+**How it works:** say *"put the **OVI STYLE BADGE** in **SOUND-IN-SPACE**"* or *"give **INSTAJAM** the **NEON GRID** with **HORIZON WAVES**"*, and the piece is taken from here, exactly as it is, and fitted into that app.
+
+**See them all live:** https://ovidemetrian.github.io/Ovi-Style-/
+
+---
+
+## The parts
+
+| Name | Folder | What it is | Lives in |
+|---|---|---|---|
+| **OVI STYLE BADGE** | `badge/` | Glass pill, top-right. Reads MADE BY OVI, slides to OVI STYLE 🫴, holds, slides back. Pull it: stretches and springs back. Tap: info page. | MAKE-IT-WAVE, SOUND-IN-SPACE |
+| **INFO PAGE** | `info-page/` | The page the badge opens: what the app is, how to use it, how it was made, links, credit. Content goes in a small block inside each app. | every PWA |
+| **CANDY KEYS** | `candy-keys/` | Round glossy 3D buttons, 1px white frame, carved ivory symbols: folder with note (load), stop, play, head turning. Colours left to right: dark green, cherry red, yellow, dark blue. Active one glows. | SOUND-IN-SPACE |
+| **MIXER FADER** | `mixer-fader/` | Mixing-desk volume fader: dark groove, amber fill, brushed-silver cap with grip lines. Horizontal or vertical. | SOUND-IN-SPACE |
+| **NEON GRID** | `backgrounds/neon-grid.*` | The Director's Desk space: endless icy tiles rolling toward you, mirrored ceiling, glowing horizon. | DIRECTORS-DESK, SOUND-IN-SPACE |
+| **TRICOLOR LAVA** | `backgrounds/tricolor-lava.js` | The Romanian lava lamp: red, yellow and blue blobs melting into each other. Can pulse with the bass. | MAKE-IT-WAVE |
+| **WARM-COOL LAVA** | `backgrounds/warm-cool-lava.css` | The common background: amber on the left into navy on the right, slow lava lamp, rays, sparkles. | CARD, PORTFOLIO |
+| **HORIZON WAVES** | `waves/` | Four neon waves pinned at both edges, swelling around the middle, each following its own part of the music. Red, yellow, blue, green. | SOUND-IN-SPACE |
+| **BAND SPLIT + 3D** | `audio/band-split.js` | A song split into four bands (250 / 900 / 3,500 Hz), each its own 3D source around the listener, with left/right ear meters. | SOUND-IN-SPACE |
+| **LOUDNESS STAGE** | `audio/loudness.js` | Compressor + makeup + limiter: full sound on a phone, never clips. About 17 dB louder in SOUND-IN-SPACE. | SOUND-IN-SPACE |
+
+Each folder has the file(s) and, where it needs markup, a `snippet.html` to paste.
+
+## House rules
+
+See [RULES.md](RULES.md): the way every app is built and credited.
+
+## Adding a new part
+
+When something in one app turns out well (*"I like this, keep it"*), it gets copied here under its own name, with a line in the table above. The app keeps working on its own copy; the kit holds the master.
+
+---
+
+Design by **Ovi Demetrian** · Media Content Delivery LLC, Phoenix · built with Claude
