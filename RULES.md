@@ -1,0 +1,27 @@
+# House rules · how every Ovi app is built
+
+**Home**
+- Every app lives on GitHub Pages, one repo per app, and installs from the home screen as a PWA (manifest + service worker).
+- When a new repo is made, it gets its About line ready to paste.
+
+**Shape**
+- A fixed square stage that looks the same on a phone and a computer. Pages move page to page, not reflowing with no logic.
+- Graphics are vector (SVG): logos, seals, icons, interface art. Sharp from phone to TV.
+- Square (1:1) PNG cards when a picture is needed, in lively red, yellow and blue.
+
+**Look**
+- Push buttons: three raised keys with white text that sit level, sink only under the finger, the active one glows: dark cherry red `#74091c`, orange-to-yellow `#d97a06 → #f4b322`, dark blue `#0d2a78`. (CANDY KEYS is the round glossy version, with dark green added.)
+- Backgrounds from the kit: WARM-COOL LAVA (the common one), NEON GRID (serious / Director's Desk), TRICOLOR LAVA (Romanian).
+
+**Credit**
+- The badge reads MADE BY OVI (OVI STYLE BADGE). Tapping it opens the app's INFO PAGE: what it is and how it was made.
+- Credits lead with **Design by Ovi Demetrian**. The honest "built with Claude" stays, small, in the footer, README or info page. Never the word "invention".
+- GGI and Ten Laws work stays vendor-neutral: credit Ovi only, no AI names.
+
+**Words in public**
+- Professional, UI/UX-focused, not playful about Ovi himself.
+- Things not yet built are written forward, as **Next**, never as a list of limits, and never claimed as done.
+
+**Working**
+- Nothing is deleted (files, repos) without asking first.
+- Ovi never edits code himself: changes are made and pushed for him.
