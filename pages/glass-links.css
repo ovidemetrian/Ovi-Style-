@@ -1,0 +1,12 @@
+/* GLASS ARROW LINKS: a list of links, each a glass tag with a pointed right edge, glowing text, swaying slowly.
+   USE: <ul class="rows"><li><a href="...">BLISS</a></li>...</ul>  + glass-links.js (draws the glass shape). From: PORTFOLIO. */
+.rows{list-style:none;margin:0;padding:0;display:grid;gap:1.4cqw}
+.rows li{display:flex;align-items:center;gap:2.8cqw}
+.rows a{flex:1;position:relative;isolation:isolate;display:flex;align-items:center;gap:1.8cqw;padding:2cqw 5cqw 2cqw 2.6cqw;color:#fff;text-decoration:none;
+  font-size:3.46cqw;font-weight:500;line-height:1.25;text-shadow:0 0 .5cqw rgba(255,255,255,.7),0 0 1.4cqw rgba(160,200,255,.6);animation:ovi-sway 9s ease-in-out infinite}
+.rows a::before{content:"";flex:none;width:1cqw;height:1cqw;border-radius:50%;background:var(--c,var(--blue))}
+.rows li:nth-child(2) a{animation-delay:-2.2s}.rows li:nth-child(3) a{animation-delay:-4.5s}.rows li:nth-child(4) a{animation-delay:-6.7s}
+.rows a .shape{position:absolute;inset:0;width:100%;height:100%;z-index:-1;overflow:visible;filter:drop-shadow(0 0 1cqw rgba(255,255,255,.25))}
+.rows a .shape path{fill:url(#ovi-glassfill);stroke:rgba(255,255,255,.7);stroke-width:1.2;vector-effect:non-scaling-stroke}
+.rows a:hover .shape{filter:drop-shadow(0 0 1.8cqw rgba(255,255,255,.55))}
+.rows small{color:var(--dim);font-size:2.52cqw;white-space:nowrap;margin-left:auto}

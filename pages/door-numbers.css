@@ -1,0 +1,11 @@
+/* DOOR NUMBERS: the small spaced-out label over a title ("DOOR 04") and the big outlined page number in the corner,
+   tinted by the page colour (class red / yellow / blue on the page). From: PORTFOLIO. */
+.kick{font:700 2.42cqw/1.3 var(--mono);letter-spacing:.22em;text-transform:uppercase;color:var(--c,var(--dim));margin-bottom:1.2cqw}
+.kick.nx{font-size:3.6cqw;letter-spacing:.16em;color:#fff3dc;transform-origin:left center;
+  text-shadow:0 0 .6cqw rgba(255,214,150,.9),0 0 1.8cqw rgba(255,150,60,.7),0 0 3.6cqw rgba(80,160,255,.55);animation:ovi-nxpulse 3.2s ease-in-out infinite}
+@keyframes ovi-nxpulse{0%,100%{transform:scale(1);filter:brightness(1)}50%{transform:scale(1.07);filter:brightness(1.35)}}
+.bignum{position:absolute!important;top:6cqw;right:4.6cqw;z-index:0!important;pointer-events:none;font:700 12.6cqw/.9 var(--sans);letter-spacing:-.04em;
+  color:color-mix(in srgb,var(--c,var(--blue)) 14%,transparent);-webkit-text-stroke:.25cqw color-mix(in srgb,var(--c,var(--blue)) 70%,transparent)}
+.has-window .bignum{top:calc(16.6cqw + 6px)}
+.page.on>.bignum{animation:ovi-numin .9s cubic-bezier(.2,.7,.2,1) both!important}
+@keyframes ovi-numin{from{opacity:0;transform:translateX(4cqw)}}

@@ -1,0 +1,50 @@
+/* NETSCAPE WINDOW: the NoEscape Navigator frame across the top of the PAGE STAGE.
+   Blue title bar with the N icon and Windows buttons (they refuse to close: shake, or glitch "NO ESCAPE" with a buzz),
+   glass toolbar keys (Reload · Home · Map), the Location line, the page counter, and the throbber (N over a green
+   horizon with meteors). "Netscape" melts into "NoEscape" every few seconds. From: PORTFOLIO, tribute to NETSCAPE. */
+.ovi-top{position:absolute;left:0;right:0;top:0;height:15.6cqw;z-index:5;background:#000;border-bottom:.25cqw solid #1d2338}
+.ovi-top .tbar{height:5cqw;display:flex;align-items:center;gap:1.2cqw;padding:0 .8cqw 0 1cqw;background:linear-gradient(90deg,#000080,#1084d0);border-bottom:1px solid #1d2338}
+.ovi-top .wt{flex:1;font:700 2.4cqw/1 var(--sans);letter-spacing:.01em;color:#fff;white-space:nowrap;overflow:hidden}
+.ovi-top .wt .sep{color:var(--yellow)}
+.ovi-top .nico{flex:none;width:3.6cqw;height:3.6cqw;display:flex;align-items:center;justify-content:center;background:#000080;color:#fff;font:700 2.7cqw/1 'Times New Roman',Times,serif;border:1px solid #fff}
+.ovi-top .wbtns{flex:none;display:flex;gap:.3cqw}
+.ovi-top .wb{width:3.8cqw;height:3.4cqw;padding:0;display:grid;place-items:center;background:#c0c0c0;border:0;border-radius:0;cursor:pointer;
+  box-shadow:inset -1px -1px #0a0a0a,inset 1px 1px #fff,inset -2px -2px #808080,inset 2px 2px #dfdfdf}
+.ovi-top .wb.wx{margin-left:.5cqw}
+.ovi-top .wb:active{box-shadow:inset 1px 1px #0a0a0a,inset -1px -1px #fff,inset 2px 2px #808080}
+.ovi-top .wb svg{width:2.2cqw;height:2.2cqw;fill:none;stroke:#000;stroke-width:1.6;stroke-linecap:square}
+.ovi-top .tools{height:5.8cqw;display:flex;align-items:center;gap:1.5cqw;padding:0 12.6cqw 0 2cqw;border-bottom:1px solid #1d2338}
+.ovi-top .tools button{flex:1;position:relative;isolation:isolate;display:flex;align-items:center;justify-content:center;height:4.1cqw;padding:0;border:0;background:none;cursor:pointer;
+  font:800 2.1cqw/1 var(--mono);letter-spacing:.05em;color:#fff;text-shadow:0 0 .5cqw #fff,0 0 1.3cqw rgba(160,200,255,.9),0 0 2.4cqw rgba(47,123,255,.6);animation:ovi-float 7s ease-in-out infinite}
+.ovi-top .tools button:nth-child(2){animation-duration:8.3s;animation-delay:-2s}.ovi-top .tools button:nth-child(3){animation-duration:6.6s;animation-delay:-4s}
+.ovi-top .tools .shape{position:absolute;inset:0;width:100%;height:100%;z-index:-1;overflow:visible;filter:drop-shadow(0 0 1cqw rgba(255,255,255,.3))}
+.ovi-top .tools .shape path{fill:url(#ovi-glassfill);stroke:rgba(255,255,255,.7);stroke-width:1.2;vector-effect:non-scaling-stroke}
+.ovi-top .loc{height:4.8cqw;display:flex;align-items:center;gap:1.2cqw;padding:0 12.4cqw 0 1.8cqw}
+.ovi-top .ll{font:700 1.99cqw/1 var(--mono);color:var(--dim)}
+.ovi-top .lf{flex:1;font:500 2.1cqw/1 var(--mono);color:#9fe3a8;background:#05070d;border:1px solid #2a3150;border-radius:.4cqw;padding:.8cqw 1.1cqw;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.ovi-top .count{font:700 2.42cqw/1 var(--mono);color:var(--yellow);letter-spacing:.08em;white-space:nowrap}
+.ovi-top .throb{position:absolute;right:1.2cqw;top:5.4cqw;width:9.6cqw;height:9.6cqw;display:block;overflow:hidden;text-decoration:none;cursor:pointer;
+  background:linear-gradient(180deg,#000020 0%,#000060 55%,#0000a0 100%);border-top:.3cqw solid #dfdfdf;border-left:.3cqw solid #dfdfdf;border-bottom:.3cqw solid #404040;border-right:.3cqw solid #404040}
+.ovi-top .throb .N{position:absolute;left:50%;top:44%;transform:translate(-50%,-50%);z-index:3;color:#fff;font:700 5.9cqw/1 'Times New Roman',Times,serif;text-shadow:.2cqw .2cqw 0 #000040}
+.ovi-top .throb .hz{position:absolute;left:-30%;right:-30%;bottom:-4.6cqw;height:7cqw;border-radius:50%;z-index:2;background:radial-gradient(ellipse at 50% 0%,#40c040 0%,#008000 60%,#004000 100%)}
+.ovi-top .throb .met{position:absolute;width:1.4cqw;height:.2cqw;background:linear-gradient(90deg,#fff,transparent);opacity:0;z-index:1;transform:rotate(-35deg);animation:ovi-meteor 2.4s linear infinite}
+.ovi-top .throb .met:nth-child(1){top:1.2cqw;left:70%}.ovi-top .throb .met:nth-child(2){top:2.6cqw;left:85%;animation-delay:.8s}.ovi-top .throb .met:nth-child(3){top:.6cqw;left:50%;animation-delay:1.6s}
+@keyframes ovi-meteor{0%{opacity:0;transform:rotate(-35deg) translateX(0)}10%{opacity:1}70%{opacity:1}100%{opacity:0;transform:rotate(-35deg) translateX(-7cqw)}}
+.ovi-top .throb.busy .N{animation:ovi-spinN 1.2s ease-in-out}
+@keyframes ovi-spinN{to{transform:translate(-50%,-50%) rotateY(360deg)}}
+.ovi-top .melt{display:inline-grid;justify-items:center}.ovi-top .melt span{grid-area:1/1;transition:opacity 1.6s ease}
+.ovi-top .melt .b{opacity:0}.ovi-top.melted .melt .a{opacity:0}.ovi-top.melted .melt .b{opacity:1}
+/* no escape */
+.ovi-stage.glitch{animation:ovi-glitch .9s steps(1) both}
+@keyframes ovi-glitch{0%{filter:none;transform:none}8%{filter:hue-rotate(90deg) saturate(3);transform:skewX(8deg) translateX(-2cqw)}
+  18%{filter:invert(1);transform:skewX(-14deg) scaleY(.9) translateX(2cqw)}28%{filter:hue-rotate(200deg) blur(1px);transform:skewY(4deg) scale(1.05)}
+  40%{filter:contrast(3) saturate(4);transform:translate(-1.5cqw,1cqw) skewX(22deg)}52%{filter:invert(1) hue-rotate(90deg);transform:scaleX(1.12) skewX(-6deg)}
+  64%{filter:blur(2px);transform:translate(1cqw,-1.5cqw) scaleY(1.06)}76%{filter:hue-rotate(300deg) saturate(3);transform:skewX(-3deg) translateX(.8cqw)}
+  88%{filter:contrast(2);transform:skewX(2deg)}100%{filter:none;transform:none}}
+.ovi-stage.glitch::after{content:"NO ESCAPE";position:absolute;inset:0;z-index:40;display:grid;place-items:center;pointer-events:none;
+  font:800 11cqw/1 var(--mono);letter-spacing:.1em;color:#fff;text-shadow:.8cqw 0 #ff3b3b,-.8cqw 0 #2f7bff,0 0 3cqw #000;
+  background:repeating-linear-gradient(0deg,rgba(0,0,0,.35) 0 .6cqw,transparent .6cqw 1.6cqw),repeating-linear-gradient(0deg,rgba(255,59,59,.12) 0 3cqw,rgba(47,123,255,.12) 3cqw 7cqw);
+  animation:ovi-nope .9s steps(1) both}
+@keyframes ovi-nope{0%,100%{opacity:0}10%,30%,50%,70%{opacity:1}20%,40%,60%{opacity:.3}}
+.ovi-stage.shake{animation:ovi-shake .35s ease}
+@keyframes ovi-shake{25%{transform:translateX(-1cqw)}50%{transform:translateX(1cqw)}75%{transform:translateX(-.5cqw)}}

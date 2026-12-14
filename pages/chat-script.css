@@ -1,0 +1,13 @@
+/* CHAT SCRIPT: the Möbius Bar look. A flickering neon line on top, then a dialogue with a gold bar on the left and
+   each speaker's name in the page colour. Put class="bar-room" on the page for the purple bar light and slow spinning rays.
+   USE: <p class="neon">If you didn't struggle with a thought...</p>
+        <div class="scene"><p><b>A large model:</b> ...</p><p><b>The Bartender:</b> ...</p></div>   From: PORTFOLIO. */
+.bar-room{--c:var(--yellow);background:radial-gradient(circle at 50% 30%,#22125a,#070a18 75%);isolation:isolate;overflow:hidden}
+.bar-room::before{content:"";position:absolute;inset:-40%;z-index:-1;opacity:.2;pointer-events:none;
+  background:repeating-conic-gradient(transparent 0 8deg,rgba(47,123,255,.7) 8deg 9deg,transparent 9deg 17deg,rgba(255,59,59,.6) 17deg 18deg);animation:ovi-spin 40s linear infinite reverse}
+.bar-room p{margin:0 0 1.6cqw;color:#d3d7e6}
+.neon{font-weight:700;font-size:5.46cqw;line-height:1.22;color:#fff!important;text-shadow:0 0 1cqw var(--blue),0 0 3cqw var(--blue);margin:0 0 2.4cqw!important;animation:ovi-flick 7s linear infinite}
+@keyframes ovi-flick{0%,18%,22%,62%,64%,100%{opacity:1}20%,63%{opacity:.55}}
+.scene{border-left:.45cqw solid var(--c,var(--yellow));padding-left:2.2cqw;margin-top:.6cqw}
+.scene p{margin:0 0 .7cqw;font-size:3.36cqw}
+.scene b{color:var(--c,var(--yellow))}

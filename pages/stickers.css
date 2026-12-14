@@ -1,0 +1,7 @@
+/* STICKERS: bumper stickers from the parking lot. Short lines as tilted strips: yellow, white, red, repeating.
+   USE: <ul class="stickers"><li>Lumină, nu vrăjală.</li><li>Trust but verify.</li>...</ul>   From: PORTFOLIO. */
+.stickers{display:flex;flex-wrap:wrap;gap:1.3cqw 1.6cqw;list-style:none;margin:0;padding:0}
+.stickers li{font-weight:700;font-size:2.84cqw;line-height:1.2;padding:1.2cqw 1.9cqw;border-radius:.9cqw;color:#111;transform:rotate(var(--r));box-shadow:0 .5cqw 0 rgba(0,0,0,.4)}
+.stickers li:nth-child(3n+1){background:var(--yellow);--r:-1.5deg}
+.stickers li:nth-child(3n+2){background:#fff;--r:1deg}
+.stickers li:nth-child(3n){background:var(--red);color:#fff;--r:-.6deg}

@@ -1,0 +1,4 @@
+/* ASK-AN-AI CHIPS: a glass link that opens an AI with the question already typed, and a copy chip beside it
+   for when the AI won't open. Looks like GLASS ARROW LINKS (use both). From: PORTFOLIO. */
+.copy{flex:none;font:700 2.21cqw/1 var(--mono);color:var(--dim);background:var(--glass);border:1px solid var(--line);border-radius:1.2cqw;padding:1.4cqw;cursor:pointer}
+.copy:hover{color:#fff;border-color:var(--c,var(--blue))}

@@ -4,7 +4,7 @@ Ovi Demetrian's shared parts for his apps: one place where each piece lives, by 
 
 **How it works:** say *"put the **OVI STYLE BADGE** in **SOUND-IN-SPACE**"* or *"give **INSTAJAM** the **NEON GRID** with **HORIZON WAVES**"*, and the piece is taken from here, exactly as it is, and fitted into that app.
 
-**See them all live:** https://ovidemetrian.github.io/Ovi-Style-/
+**See them all live:** https://ovidemetrian.github.io/Ovi-Style-/ · page parts: https://ovidemetrian.github.io/Ovi-Style-/pages.html
 
 ---
 
@@ -22,6 +22,17 @@ Ovi Demetrian's shared parts for his apps: one place where each piece lives, by 
 | **MILKDROP** | `backgrounds/milkdrop/` | The Winamp classic: colourful fractal shapes swirling with the music, a new random preset every 25 seconds. Loads only when switched on (about 850 KB). Butterchurn by Jordan Berg (MIT); presets by their original MilkDrop authors. | MAKE-IT-WAVE |
 | **HORIZON WAVES** | `waves/` | Four neon waves pinned at both edges, swelling around the middle, each following its own part of the music. Red, yellow, blue, green. | SOUND-IN-SPACE |
 | **OVI STYLE THEME** | `audio/ovi-style-theme.mp3` | The kit's own song, Remix Bagă by Ovi Demetrian. Plays on the kit page; the waves and MilkDrop follow it. | the kit |
+| **PAGE STAGE** | `pages/page-stage.*` | The fixed square: page to page with BACK · MADE BY OVI · NEXT glass arrow keys, swipe and arrow keys; wraps round both ways. | PORTFOLIO |
+| **NETSCAPE WINDOW** | `pages/netscape-window.*` | The NoEscape Navigator frame: blue title bar, Windows buttons that refuse to close (shake / NO ESCAPE glitch), Reload · Home · Map, Location line, page counter, throbber. | PORTFOLIO |
+| **DOOR NUMBERS** | `pages/door-numbers.*` | Spaced-out label over the title ("DOOR 04") and the big outlined page number, tinted by the page colour. | PORTFOLIO |
+| **GLASS ARROW LINKS** | `pages/glass-links.*` | Links as glass tags with a pointed right edge, glowing text, slow sway. | PORTFOLIO |
+| **ASK-AN-AI CHIPS** | `pages/ask-ai.*` | Opens Claude, ChatGPT, Perplexity or Gemini with the question already typed, plus a copy chip. | PORTFOLIO |
+| **CHAT SCRIPT** | `pages/chat-script.css` | The Möbius Bar room: flickering neon line, dialogue with coloured speaker names, purple light and spinning rays. | PORTFOLIO |
+| **STICKERS** | `pages/stickers.css` | Bumper stickers: tilted strips in yellow, white and red. | PORTFOLIO |
+| **AI BRIEFING BOX** | `pages/briefing.css` | Dark terminal panel in monospace, scrolls inside the page. | PORTFOLIO |
+| **PORTAL CLOCK** | `pages/portal-clock.css` | The Future Past Portal: spinning red / yellow / blue vortex, clock hands running backwards; tap to warp. | PORTFOLIO |
+| **TRICOLOR TITLE + PILL** | `pages/tricolor.css` | Text in red into yellow into blue, the big closing line, the gradient pill button. | PORTFOLIO |
+| **FONTS** | `fonts/` | Space Grotesk and JetBrains Mono, the portfolio's typefaces (SIL Open Font License). Shared tokens in `pages/tokens.css`. | PORTFOLIO |
 | **BAND SPLIT + 3D** | `audio/band-split.js` | A song split into four bands (250 / 900 / 3,500 Hz), each its own 3D source around the listener, with left/right ear meters. | SOUND-IN-SPACE |
 | **LOUDNESS STAGE** | `audio/loudness.js` | Compressor + makeup + limiter: full sound on a phone, never clips. About 17 dB louder in SOUND-IN-SPACE. | SOUND-IN-SPACE |
 

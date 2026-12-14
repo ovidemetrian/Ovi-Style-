@@ -1,0 +1,37 @@
+/* PAGE STAGE: the fixed square. Same shape on every screen; pages move page to page (next page, next page).
+   BACK · MADE BY OVI · NEXT at the bottom as glass arrow keys. Swipe, arrow keys and Space work too.
+   Everything inside is sized in cqw (1cqw = 1% of the square), so it looks identical on a phone and a TV.
+   From: PORTFOLIO. */
+.ovi-stage{position:relative;z-index:1;width:min(100vw,100dvh);height:min(100vw,100dvh);container-type:size;overflow:hidden;
+  background:rgba(4,6,15,.42);box-shadow:0 0 0 1px var(--line),0 0 8vmin rgba(0,0,0,.5);color:var(--ink);font-family:var(--sans)}
+.ovi-stage::before{content:"";position:absolute;inset:0;pointer-events:none;
+  background:repeating-linear-gradient(0deg,transparent 0 4.9cqw,rgba(255,255,255,.035) 4.9cqw 5cqw),repeating-linear-gradient(90deg,transparent 0 4.9cqw,rgba(255,255,255,.035) 4.9cqw 5cqw)}
+.ovi-stage a{color:#9cc3ff;text-underline-offset:.4cqw}
+.ovi-stage .page{position:absolute;inset:0;padding:6cqw 5cqw 12cqw;display:flex;flex-direction:column;justify-content:center;font-size:3.57cqw;line-height:1.4;
+  opacity:0;visibility:hidden;transition:opacity .5s ease,transform .5s ease,visibility 0s .5s}
+.ovi-stage.has-window .page{padding-top:17cqw}
+.ovi-stage .page.on{opacity:1;visibility:visible;transform:none;transition:opacity .5s ease,transform .5s ease}
+.ovi-stage .page.from-right{transform:translateX(6cqw)}.ovi-stage .page.from-left{transform:translateX(-6cqw)}
+.ovi-stage .page.warp{transform:scale(.3) rotate(-160deg)}
+.ovi-stage .page>*{position:relative;z-index:1}
+.ovi-stage .page.on>*{animation:ovi-rise .7s cubic-bezier(.2,.7,.2,1) both}
+.ovi-stage .page.on>*:nth-child(2){animation-delay:.07s}.ovi-stage .page.on>*:nth-child(3){animation-delay:.14s}
+.ovi-stage .page.on>*:nth-child(4){animation-delay:.21s}.ovi-stage .page.on>*:nth-child(n+5){animation-delay:.28s}
+@keyframes ovi-rise{from{opacity:0;transform:translateY(2cqw)}}
+.ovi-stage h2{margin:0 0 1.2cqw;font-size:6.72cqw;line-height:1.05;letter-spacing:-.01em}
+.ovi-stage .lead{color:var(--dim);margin:0 0 2cqw;font-size:3.57cqw;line-height:1.35}
+/* bottom bar */
+.ovi-bot{position:absolute;left:0;right:0;bottom:0;height:11cqw;z-index:5;display:flex;align-items:center;justify-content:center;gap:2.6cqw;padding:0 2.4cqw}
+.ovi-bot button{position:relative;isolation:isolate;display:flex;align-items:center;justify-content:center;width:15cqw;height:6.4cqw;padding:0;cursor:pointer;background:none;border:0;
+  font:800 2.94cqw/1 var(--mono);letter-spacing:.06em;color:#fff;text-shadow:0 0 .6cqw #fff,0 0 1.6cqw rgba(160,200,255,.95),0 0 3cqw rgba(47,123,255,.7);animation:ovi-float 8s ease-in-out infinite}
+.ovi-bot .next{padding-right:1.6cqw;animation-delay:-3s}.ovi-bot .prev{padding-left:1.6cqw}
+.ovi-bot .shape{position:absolute;inset:0;width:100%;height:100%;z-index:-1;overflow:visible;filter:drop-shadow(0 0 1.2cqw rgba(255,255,255,.35))}
+.ovi-bot .shape path{fill:url(#ovi-glassfill);stroke:rgba(255,255,255,.7);stroke-width:1.2;vector-effect:non-scaling-stroke}
+.ovi-bot button:hover .shape{filter:drop-shadow(0 0 2cqw rgba(255,255,255,.6))}
+/* the middle glass tag (MADE BY OVI) */
+.ovi-bot .tag{height:6.4cqw;padding:0 2.2cqw;display:grid;place-items:center;white-space:nowrap;font:800 2.94cqw/1 var(--mono);letter-spacing:.12em;color:#fff;cursor:pointer;
+  background:linear-gradient(180deg,rgba(255,255,255,.30),rgba(255,255,255,.10));border:1px solid rgba(255,255,255,.55);
+  box-shadow:inset 0 .5cqw .8cqw rgba(255,255,255,.35),inset 0 -.4cqw .8cqw rgba(0,0,0,.18),0 0 2cqw rgba(255,255,255,.18);
+  -webkit-backdrop-filter:blur(1.6cqw);backdrop-filter:blur(1.6cqw);text-shadow:0 0 .6cqw #fff,0 0 1.6cqw rgba(160,200,255,.95),0 0 3cqw rgba(47,123,255,.7);
+  animation:ovi-sway 9s ease-in-out infinite}
+@media (prefers-reduced-motion:reduce){.ovi-stage *,.ovi-stage *::before,.ovi-stage *::after{animation:none!important;transition:none!important}}

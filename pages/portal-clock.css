@@ -1,0 +1,12 @@
+/* PORTAL CLOCK: the Future Past Portal. A spinning red / yellow / blue vortex with clock hands running backwards.
+   Tap it to warp to another page (with PAGE STAGE: data-go="pageid" data-warp="1").
+   USE: <button class="vortex" data-go="bar" data-warp="1" aria-label="Step through"><span class="hand h"></span><span class="hand m"></span></button>
+   Side by side with text: wrap both in <div class="pt-row">.   From: PORTFOLIO. */
+.pt-row{display:flex;align-items:center;gap:5cqw;text-align:left}
+.vortex{flex:none;position:relative;width:38cqw;height:38cqw;border-radius:50%;border:0;padding:0;cursor:pointer;
+  background:repeating-conic-gradient(var(--blue) 0 10deg,var(--bg) 10deg 20deg,var(--red) 20deg 30deg,var(--bg) 30deg 40deg,var(--yellow) 40deg 50deg,var(--bg) 50deg 60deg);
+  animation:ovi-spin 9s linear infinite reverse;box-shadow:0 0 5cqw rgba(47,123,255,.6)}
+.vortex::before{content:"";position:absolute;inset:16%;border-radius:50%;background:radial-gradient(circle,var(--bg) 35%,transparent 72%)}
+.vortex .hand{position:absolute;left:50%;top:50%;width:1cqw;border-radius:1cqw;background:var(--ink);transform-origin:50% 100%}
+.vortex .hand.h{height:7cqw;margin:-7cqw 0 0 -.5cqw;animation:ovi-spin 6s linear infinite reverse}
+.vortex .hand.m{height:11cqw;margin:-11cqw 0 0 -.5cqw;animation:ovi-spin 1.5s linear infinite reverse;background:var(--yellow)}

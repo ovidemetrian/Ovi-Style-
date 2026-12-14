@@ -1,9 +1,10 @@
-const CACHE = 'ovi-style-v2';
+const CACHE = 'ovi-style-v3';
 const ASSETS = ['./', 'index.html', 'manifest.webmanifest', 'icon.svg',
   'badge/ovi-style-badge.css', 'badge/ovi-style-badge.js', 'info-page/about.js',
   'candy-keys/candy-keys.css', 'mixer-fader/mixer-fader.css', 'mixer-fader/mixer-fader.js',
   'backgrounds/neon-grid.css', 'backgrounds/neon-grid.js', 'backgrounds/tricolor-lava.js', 'backgrounds/warm-cool-lava.css',
-  'waves/horizon-waves.js', 'backgrounds/milkdrop/milkdrop.js'];
+  'waves/horizon-waves.js', 'backgrounds/milkdrop/milkdrop.js',
+  'pages.html', 'fonts/fonts.css', 'pages/ask-ai.css', 'pages/ask-ai.js', 'pages/briefing.css', 'pages/chat-script.css', 'pages/door-numbers.css', 'pages/door-numbers.js', 'pages/glass-links.css', 'pages/glass-links.js', 'pages/netscape-window.css', 'pages/netscape-window.js', 'pages/page-stage.css', 'pages/page-stage.js', 'pages/portal-clock.css', 'pages/stickers.css', 'pages/tokens.css', 'pages/tricolor.css'];
 self.addEventListener('install', e => {
   e.waitUntil(caches.open(CACHE).then(c => c.addAll(ASSETS)).then(() => self.skipWaiting()));
 });

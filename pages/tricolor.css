@@ -1,0 +1,7 @@
+/* TRICOLOR TITLE + PILL: red into yellow into blue. .tri paints any text in the three colours;
+   .sign is the big closing line ("Lumină, nu vrăjală."); .go is the gradient pill button with embossed white text.
+   USE: <p class="sign tri">Lumină, nu vrăjală.</p>  <a class="go" href="mailto:...">ovidemetrian@gmail.com</a>   From: PORTFOLIO. */
+.tri{background:linear-gradient(90deg,var(--red),var(--yellow),var(--blue));-webkit-background-clip:text;background-clip:text;color:transparent}
+.sign{font-size:7.98cqw;font-weight:800;margin:0 0 1cqw}
+.go{display:inline-block;font:700 2.84cqw/1 var(--mono);letter-spacing:.1em;padding:2.4cqw 3.8cqw;border-radius:99cqw;border:0;cursor:pointer;color:#fff!important;text-decoration:none;
+  text-shadow:0 .28cqw 0 rgba(0,0,0,.5),0 -.12cqw 0 rgba(255,255,255,.55),0 .5cqw 1.2cqw rgba(0,0,0,.4);background:linear-gradient(90deg,var(--red),var(--yellow),var(--blue))}

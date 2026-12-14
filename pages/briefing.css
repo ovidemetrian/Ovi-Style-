@@ -1,0 +1,3 @@
+/* AI BRIEFING BOX: a dark terminal panel in monospace that scrolls inside the page. For text written for both
+   humans and AIs (an llms.txt). USE: <pre class="brief"># Title ...</pre>   From: PORTFOLIO. */
+.brief{flex:1;min-height:0;overflow:auto;white-space:pre-wrap;font:2.62cqw/1.5 var(--mono);color:var(--dim);background:rgba(0,0,0,.55);border:1px solid var(--line);border-radius:1.6cqw;padding:2cqw;margin:0}
