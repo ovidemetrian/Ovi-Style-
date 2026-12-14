@@ -21,9 +21,13 @@ html,body{height:100%}
 body{color:#e6edf3;font-family:system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;overflow:hidden;-webkit-tap-highlight-color:transparent}
 .ovi-lava{position:fixed;inset:0;width:100%;height:100%;z-index:0}
 .ovi-waves{position:fixed;inset:0;width:100%;height:100%;z-index:0;pointer-events:none}
+.ovi-milkdrop{position:fixed;inset:0;width:100%;height:100%;z-index:0;display:none;background:#000}
 body[data-bg="grid"] .ovi-lava,body[data-bg="grid"] .ovi-warmcool{display:none}
 body[data-bg="tricolor"] .ovi-space,body[data-bg="tricolor"] .ovi-warmcool{display:none}
 body[data-bg="warmcool"] .ovi-space,body[data-bg="warmcool"] .ovi-lava{display:none}
+body[data-bg="milkdrop"] .ovi-space,body[data-bg="milkdrop"] .ovi-lava,body[data-bg="milkdrop"] .ovi-warmcool{display:none}
+body[data-bg="milkdrop"] .ovi-milkdrop{display:block}
+.now{font:700 10px/1.3 Helvetica,Arial,sans-serif;letter-spacing:.14em;color:#fff;opacity:.75;text-shadow:0 1px 3px #000;text-align:center;min-height:13px}
 .page{position:relative;z-index:1;height:100%;height:100svh;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:18px;padding:16px}
 h1{font-size:clamp(22px,6.4vw,34px);font-weight:900;letter-spacing:.08em;text-align:center;
   background:linear-gradient(90deg,#ff4d5e,#ffcd37,#3b8cff);-webkit-background-clip:text;background-clip:text;color:transparent;
@@ -43,6 +47,7 @@ h1{font-size:clamp(22px,6.4vw,34px);font-weight:900;letter-spacing:.08em;text-al
 <body data-bg="grid">
 <div class="ovi-space" aria-hidden="true"><canvas></canvas><div class="hz"></div></div>
 <canvas class="ovi-lava" aria-hidden="true"></canvas>
+<canvas class="ovi-milkdrop" aria-hidden="true"></canvas>
 <canvas class="ovi-waves" aria-hidden="true"></canvas>
 <div class="ovi-warmcool" aria-hidden="true"><div class="blob a"></div><div class="blob b"></div><div class="blob c"></div><div class="rays"></div>
   <span class="spark" style="left:12%;top:18%"></span><span class="spark" style="left:28%;top:78%;animation-delay:1.3s"></span>
@@ -51,22 +56,24 @@ h1{font-size:clamp(22px,6.4vw,34px);font-weight:900;letter-spacing:.08em;text-al
 <main class="page">
   <div class="part"><h1>OVI STYLE</h1><p class="tag">the kit · every part by name</p></div>
 
-  <div class="part"><div class="stage" data-horizon></div><p class="nm">HORIZON WAVES · tap ▶</p></div>
+  <div class="part"><div class="stage" data-horizon></div><p class="nm">HORIZON WAVES · tap ▶ for music</p></div>
 
   <div class="part">
     <div class="keys">
-      <button type="button" class="key song" aria-label="Load"><span class="ic"><svg class="gl" viewBox="0 0 32 32" aria-hidden="true"><path class="f" d="M3.5 9.2c0-1.2 1-2.2 2.2-2.2h6.1c.6 0 1.1.2 1.5.6l2.2 2.2h10.8c1.2 0 2.2 1 2.2 2.2v12.2c0 1.2-1 2.2-2.2 2.2H5.7c-1.2 0-2.2-1-2.2-2.2z"/><path class="cut" d="M18.6 12.4v7.4a2.9 2.4 0 1 1-1.6-2.1v-6.3l5.6-1.4v2.2z"/></svg></span></button>
+      <button type="button" class="key song" id="load" aria-label="Load your own song"><span class="ic"><svg class="gl" viewBox="0 0 32 32" aria-hidden="true"><path class="f" d="M3.5 9.2c0-1.2 1-2.2 2.2-2.2h6.1c.6 0 1.1.2 1.5.6l2.2 2.2h10.8c1.2 0 2.2 1 2.2 2.2v12.2c0 1.2-1 2.2-2.2 2.2H5.7c-1.2 0-2.2-1-2.2-2.2z"/><path class="cut" d="M18.6 12.4v7.4a2.9 2.4 0 1 1-1.6-2.1v-6.3l5.6-1.4v2.2z"/></svg></span></button>
       <button type="button" class="key stop" id="stop" aria-label="Stop"><span class="ic"><svg class="gl" viewBox="0 0 32 32" aria-hidden="true"><rect class="f" x="8.5" y="8.5" width="15" height="15" rx="3.2"/></svg></span></button>
       <button type="button" class="key go" id="go" aria-label="Play"><span class="ic"><svg class="gl" viewBox="0 0 32 32" aria-hidden="true"><path class="f" d="M12.3 7.6c-1.2-.8-2.8.1-2.8 1.5v13.8c0 1.4 1.6 2.3 2.8 1.5l10.4-6.9c1.1-.7 1.1-2.3 0-3z"/></svg></span></button>
       <button type="button" class="key track" aria-label="Head track"><span class="ic"><svg class="gl" viewBox="0 0 32 32" aria-hidden="true"><circle class="f" cx="16" cy="16" r="4.2"/><path class="ln" d="M6.6 13.2A10 10 0 0 1 22.8 8.4"/><path class="f" d="M24.9 6.2l-.6 5.6-5.2-2.3z"/><path class="ln" d="M25.4 18.8A10 10 0 0 1 9.2 23.6"/><path class="f" d="M7.1 25.8l.6-5.6 5.2 2.3z"/></svg></span></button>
     </div>
+    <p class="now" id="now">OVI STYLE THEME · REMIX BAGĂ</p>
     <p class="nm">CANDY KEYS</p>
+    <input type="file" id="pick" accept="audio/*" hidden>
   </div>
 
   <div class="part"><input type="range" class="fader" min="0" max="1" step="0.01" value="0.7" aria-label="Volume" style="width:min(80vw,328px)"><p class="nm">MIXER FADER</p></div>
 
   <div class="part">
-    <div class="bgs"><button data-bg="grid" class="on">NEON GRID</button><button data-bg="tricolor">TRICOLOR LAVA</button><button data-bg="warmcool">WARM-COOL LAVA</button></div>
+    <div class="bgs"><button data-bg="grid" class="on">NEON GRID</button><button data-bg="tricolor">TRICOLOR LAVA</button><button data-bg="warmcool">WARM-COOL LAVA</button><button data-bg="milkdrop">MILKDROP</button></div>
     <p class="nm">BACKGROUNDS</p>
   </div>
 </main>
@@ -75,16 +82,50 @@ h1{font-size:clamp(22px,6.4vw,34px);font-weight:900;letter-spacing:.08em;text-al
 
 <script>
 (function(){
-  // backgrounds
-  document.querySelectorAll('.bgs button').forEach(function(b){b.addEventListener('click',function(){
-    document.body.dataset.bg=b.dataset.bg;document.querySelectorAll('.bgs button').forEach(function(x){x.classList.toggle('on',x===b)});})});
-  // waves demo: made-up levels that breathe, so the waves can be seen without music
-  var on=false,go=document.getElementById('go'),stop=document.getElementById('stop');
-  window.OVI_WAVES={on:false,levels:function(){var t=performance.now()/1000;
-    return [0,1,2,3].map(function(i){var v=.45+.45*Math.max(0,Math.sin(t*(1.6+i*.7)+i));return [v*(.6+.4*Math.sin(t*.5+i)),v*(.6+.4*Math.cos(t*.5+i))]})},
+  var $=function(q){return document.querySelector(q)}, go=$('#go'), stop=$('#stop'), fader=$('.fader'), now=$('#now');
+  // THE MUSIC: the Ovi Style theme plays from audio/ovi-style-theme.mp3; the folder key loads any song from the phone.
+  var song=new Audio('audio/ovi-style-theme.mp3'); song.loop=true; song.preload='none';
+  var ctx=null, src=null, master=null, bands=null, buf=new Float32Array(256), peak=.02, ownUrl=null;
+  function rig(){
+    if(ctx) return;
+    ctx=new (window.AudioContext||window.webkitAudioContext)();
+    src=ctx.createMediaElementSource(song); master=ctx.createGain(); master.gain.value=+fader.value;
+    src.connect(master); master.connect(ctx.destination);
+    // four bands for the four waves (250 / 900 / 3,500 Hz, like SOUND-IN-SPACE), each with a left and right ear meter
+    var XO=[250,900,3500];
+    function filt(t,f){var q=ctx.createBiquadFilter();q.type=t;q.frequency.value=f;q.Q.value=-3.0103;return q}
+    bands=[0,1,2,3].map(function(i){
+      var f=[]; if(i>0) f.push(filt('highpass',XO[i-1]),filt('highpass',XO[i-1])); if(i<3) f.push(filt('lowpass',XO[i]),filt('lowpass',XO[i]));
+      for(var k=0;k<f.length-1;k++) f[k].connect(f[k+1]);
+      var sp=ctx.createChannelSplitter(2), aL=ctx.createAnalyser(), aR=ctx.createAnalyser(); aL.fftSize=aR.fftSize=256;
+      src.connect(f[0]); f[f.length-1].connect(sp); sp.connect(aL,0); sp.connect(aR,1);
+      return [aL,aR];
+    });
+  }
+  function rms(a){a.getFloatTimeDomainData(buf);var t=0;for(var i=0;i<buf.length;i++)t+=buf[i]*buf[i];return Math.sqrt(t/buf.length)}
+  window.OVI_WAVES={on:false,
+    levels:function(){ if(!bands) return [[0,0],[0,0],[0,0],[0,0]];
+      var lv=bands.map(function(b){return [rms(b[0]),rms(b[1])]}), mx=0; lv.forEach(function(v){mx=Math.max(mx,v[0],v[1])});
+      peak=Math.max(mx,peak*.997,.004); return lv.map(function(v){return [v[0]/peak,v[1]/peak]}); },
     centres:function(){return [.3,.7,.35,.65]}};
-  go.addEventListener('click',function(){window.OVI_WAVES.on=true;go.classList.add('on')});
-  stop.addEventListener('click',function(){window.OVI_WAVES.on=false;go.classList.remove('on')});
+  function play(){
+    rig(); if(ctx.state==='suspended') ctx.resume();
+    song.play().then(function(){ window.OVI_WAVES.on=true; go.classList.add('on'); if(document.body.dataset.bg==='milkdrop') milk(); })
+      .catch(function(){ now.textContent='That song could not play. Try another file.'; });
+  }
+  function halt(){ song.pause(); window.OVI_WAVES.on=false; go.classList.remove('on'); }
+  go.addEventListener('click',play);
+  stop.addEventListener('click',function(){ halt(); song.currentTime=0; });
+  fader.addEventListener('input',function(){ if(master) master.gain.setTargetAtTime(+fader.value,ctx.currentTime,.03); });
+  $('#load').addEventListener('click',function(){ $('#pick').click(); });
+  $('#pick').addEventListener('change',function(e){ var f=e.target.files[0]; e.target.value=''; if(!f) return;
+    halt(); if(ownUrl) URL.revokeObjectURL(ownUrl); ownUrl=URL.createObjectURL(f); song.src=ownUrl;
+    now.textContent=f.name.replace(/\.[^.]+$/,'').toUpperCase(); play(); });
+  // BACKGROUNDS: MILKDROP loads only when chosen, and listens to the music
+  function milk(){ rig(); if(window.OviMilkdrop) OviMilkdrop.start(ctx,src).then(function(ok){ if(!ok) now.textContent='MilkDrop could not start on this device.'; }); }
+  document.querySelectorAll('.bgs button').forEach(function(b){b.addEventListener('click',function(){
+    document.body.dataset.bg=b.dataset.bg; document.querySelectorAll('.bgs button').forEach(function(x){x.classList.toggle('on',x===b)});
+    if(b.dataset.bg==='milkdrop'){ milk(); if(song.paused) play(); } else if(window.OviMilkdrop) OviMilkdrop.stop(); })});
   if('serviceWorker' in navigator)addEventListener('load',function(){navigator.serviceWorker.register('sw.js').catch(function(){})});
 })();
 </script>
@@ -93,6 +134,7 @@ h1{font-size:clamp(22px,6.4vw,34px);font-weight:900;letter-spacing:.08em;text-al
 <script src="waves/horizon-waves.js" defer></script>
 <script src="mixer-fader/mixer-fader.js" defer></script>
 <script src="badge/ovi-style-badge.js" defer></script>
+<script src="backgrounds/milkdrop/milkdrop.js" defer></script>
 
 <script type="application/json" id="about">
 {
@@ -100,8 +142,8 @@ h1{font-size:clamp(22px,6.4vw,34px);font-weight:900;letter-spacing:.08em;text-al
   "tagline": "The kit: Ovi Demetrian's shared parts, one place for every piece, by name.",
   "sections": [
     {"h":"What it is","p":["Every part that turned out well in one app lives here under its own name, ready to drop into any other app exactly as it is.","Say: put the OVI STYLE BADGE in SOUND-IN-SPACE, or give INSTAJAM the NEON GRID with HORIZON WAVES."]},
-    {"h":"The parts","list":["OVI STYLE BADGE: this glass pill. MADE BY OVI, slides to OVI STYLE, back. Tap: info page.","INFO PAGE: this page.","CANDY KEYS: round glossy buttons with carved symbols.","MIXER FADER: mixing-desk volume fader.","NEON GRID: the Director's Desk space.","TRICOLOR LAVA: the Romanian lava lamp.","WARM-COOL LAVA: the common amber-to-navy background.","HORIZON WAVES: four neon waves pinned at both edges.","BAND SPLIT + 3D and LOUDNESS STAGE: the sound of SOUND-IN-SPACE."]},
-    {"h":"How it was made","p":["Design by Ovi Demetrian. Parts gathered from MAKE-IT-WAVE, SOUND-IN-SPACE, DIRECTORS-DESK and his portfolio.","Built with Claude."]}
+    {"h":"The parts","list":["OVI STYLE BADGE: this glass pill. MADE BY OVI, slides to OVI STYLE, back. Tap: info page.","INFO PAGE: this page.","CANDY KEYS: round glossy buttons with carved symbols.","MIXER FADER: mixing-desk volume fader.","NEON GRID: the Director's Desk space.","TRICOLOR LAVA: the Romanian lava lamp.","WARM-COOL LAVA: the common amber-to-navy background.","MILKDROP: the Winamp classic from MAKE-IT-WAVE, swirling with the music.","OVI STYLE THEME: the kit's own song, Remix Bagă. Tap play to hear it.","HORIZON WAVES: four neon waves pinned at both edges.","BAND SPLIT + 3D and LOUDNESS STAGE: the sound of SOUND-IN-SPACE."]},
+    {"h":"How it was made","p":["Design by Ovi Demetrian. Parts gathered from MAKE-IT-WAVE, SOUND-IN-SPACE, DIRECTORS-DESK and his portfolio.","Built with Claude.","MilkDrop look: Butterchurn by Jordan Berg (MIT), a web version of MilkDrop by Ryan Geiss; presets by their original MilkDrop authors."]}
   ],
   "links":[{"label":"Source on GitHub","url":"https://github.com/ovidemetrian/Ovi-Style-"},{"label":"SOUND-in-SPACE","url":"https://ovidemetrian.github.io/SOUND-IN-SPACE/"},{"label":"Make It Wave","url":"https://ovidemetrian.github.io/MAKE---IT---WAVE/"},{"label":"Media Content Delivery","url":"https://www.mediacontentdelivery.com"}],
   "credit": "Design by <b>Ovi Demetrian<\/b> · built with Claude"

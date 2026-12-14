@@ -19,7 +19,9 @@ Ovi Demetrian's shared parts for his apps: one place where each piece lives, by 
 | **NEON GRID** | `backgrounds/neon-grid.*` | The Director's Desk space: endless icy tiles rolling toward you, mirrored ceiling, glowing horizon. | DIRECTORS-DESK, SOUND-IN-SPACE |
 | **TRICOLOR LAVA** | `backgrounds/tricolor-lava.js` | The Romanian lava lamp: red, yellow and blue blobs melting into each other. Can pulse with the bass. | MAKE-IT-WAVE |
 | **WARM-COOL LAVA** | `backgrounds/warm-cool-lava.css` | The common background: amber on the left into navy on the right, slow lava lamp, rays, sparkles. | CARD, PORTFOLIO |
+| **MILKDROP** | `backgrounds/milkdrop/` | The Winamp classic: colourful fractal shapes swirling with the music, a new random preset every 25 seconds. Loads only when switched on (about 850 KB). Butterchurn by Jordan Berg (MIT); presets by their original MilkDrop authors. | MAKE-IT-WAVE |
 | **HORIZON WAVES** | `waves/` | Four neon waves pinned at both edges, swelling around the middle, each following its own part of the music. Red, yellow, blue, green. | SOUND-IN-SPACE |
+| **OVI STYLE THEME** | `audio/ovi-style-theme.mp3` | The kit's own song, Remix Bagă by Ovi Demetrian. Plays on the kit page; the waves and MilkDrop follow it. | the kit |
 | **BAND SPLIT + 3D** | `audio/band-split.js` | A song split into four bands (250 / 900 / 3,500 Hz), each its own 3D source around the listener, with left/right ear meters. | SOUND-IN-SPACE |
 | **LOUDNESS STAGE** | `audio/loudness.js` | Compressor + makeup + limiter: full sound on a phone, never clips. About 17 dB louder in SOUND-IN-SPACE. | SOUND-IN-SPACE |
 
