@@ -4,7 +4,7 @@ Ovi Demetrian's shared parts for his apps: one place where each piece lives, by 
 
 **How it works:** say *"put the **OVI STYLE BADGE** in **SOUND-IN-SPACE**"* or *"give **INSTAJAM** the **NEON GRID** with **HORIZON WAVES**"*, and the piece is taken from here, exactly as it is, and fitted into that app.
 
-**See them all live:** https://ovidemetrian.github.io/Ovi-Style-/ · page parts: https://ovidemetrian.github.io/Ovi-Style-/pages.html
+**See them all live:** https://ovidemetrian.github.io/Ovi-Style-/ · page parts: https://ovidemetrian.github.io/Ovi-Style-/pages.html · IUDC parts: https://ovidemetrian.github.io/Ovi-Style-/iudc.html
 
 ---
 
@@ -33,6 +33,9 @@ Ovi Demetrian's shared parts for his apps: one place where each piece lives, by 
 | **PORTAL CLOCK** | `pages/portal-clock.css` | The Future Past Portal: spinning red / yellow / blue vortex, clock hands running backwards; tap to warp. | PORTFOLIO |
 | **TRICOLOR TITLE + PILL** | `pages/tricolor.css` | Text in red into yellow into blue, the big closing line, the gradient pill button. | PORTFOLIO |
 | **FONTS** | `fonts/` | Space Grotesk and JetBrains Mono, the portfolio's typefaces (SIL Open Font License). Shared tokens in `pages/tokens.css`. | PORTFOLIO |
+| **IUDC SEAL** | `iudc/` | The proof tag beside every action: ✓ confirmed only when the gear reads it back; otherwise sent · not verified, simulated, differs, no connector, ✗ refused. | DIRECTORS-DESK |
+| **IUDC HEALTH LIGHTS** | `iudc/` | One lamp per connector: green breathes, amber blinks, red holds, dark = no connector yet. | DIRECTORS-DESK |
+| **HUMAN KEYS** | `iudc/` | HUSH, BLACKOUT, FADE TO BLACK: red outline, HUMAN ONLY, tap to engage, hold to release. No code can press them. | DIRECTORS-DESK |
 | **BAND SPLIT + 3D** | `audio/band-split.js` | A song split into four bands (250 / 900 / 3,500 Hz), each its own 3D source around the listener, with left/right ear meters. | SOUND-IN-SPACE |
 | **LOUDNESS STAGE** | `audio/loudness.js` | Compressor + makeup + limiter: full sound on a phone, never clips. About 17 dB louder in SOUND-IN-SPACE. | SOUND-IN-SPACE |
 

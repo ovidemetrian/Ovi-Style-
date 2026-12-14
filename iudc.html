@@ -1,0 +1,118 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>OVI STYLE · IUDC parts</title>
+<meta name="description" content="IUDC parts from Director's Desk: the IUDC seal, IUDC health lights and the human keys. IUDC, the standard connector: iudc.io">
+<meta name="author" content="Ovi Demetrian">
+<meta name="theme-color" content="#000000">
+<link rel="manifest" href="manifest.webmanifest">
+<link rel="icon" href="icon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="fonts/fonts.css">
+<link rel="stylesheet" href="backgrounds/neon-grid.css">
+<link rel="stylesheet" href="pages/tokens.css">
+<link rel="stylesheet" href="pages/page-stage.css">
+<link rel="stylesheet" href="pages/door-numbers.css">
+<link rel="stylesheet" href="pages/tricolor.css">
+<link rel="stylesheet" href="iudc/iudc.css">
+<style>
+*{box-sizing:border-box}
+html,body{margin:0;height:100%;font-family:var(--sans)}
+body{display:grid;place-items:center;overflow:hidden}
+.ovi-stage{background:rgba(4,6,15,.55)}
+.list{display:grid;gap:2cqw;margin:1cqw 0 0;padding:0;list-style:none}
+.list li{display:flex;align-items:center;justify-content:space-between;gap:3cqw;padding:2.2cqw 3cqw;border-radius:2cqw;background:rgba(10,13,20,.82);border:1px solid var(--line);font-size:3.3cqw}
+.list li span{color:var(--dim);font-size:2.7cqw}
+.try{font:800 3cqw/1 var(--mono);letter-spacing:.08em;color:#fff;background:#74091c;border:0;border-radius:1.6cqw;padding:2.2cqw 3cqw;cursor:pointer;box-shadow:0 .8cqw 0 #2a0009}
+.try:active{transform:translateY(.6cqw);box-shadow:0 .2cqw 0 #2a0009}
+.keysrow{display:flex;flex-wrap:wrap;gap:3cqw;margin:2cqw 0}
+.out{font:600 3cqw/1.4 var(--mono);color:var(--dim);min-height:5cqw}
+.end{align-items:center;text-align:center}
+</style>
+</head>
+<body>
+<div class="ovi-space" aria-hidden="true"><canvas></canvas><div class="hz"></div></div>
+
+<div class="ovi-stage">
+  <section class="page door blue" id="seal">
+    <div class="kick">IUDC · part 1 · the seal</div>
+    <h2>IUDC SEAL</h2>
+    <p class="lead">Only the gear's own read-back turns green. Everything else says what it really is.</p>
+    <ul class="list">
+      <li>Presenter mic live <span class="iudc-seal" id="live" data-state="none"></span> <button class="try" id="tryBtn" type="button">SEND</button></li>
+      <li>Stage wash 80% <span class="iudc-seal" data-state="sim"></span></li>
+      <li>Camera 2 to program <span class="iudc-seal" data-state="diff"></span></li>
+      <li>Stream start <span class="iudc-seal" data-state="bad"></span></li>
+    </ul>
+  </section>
+
+  <section class="page door yellow" id="health">
+    <div class="kick">IUDC · part 2 · health lights</div>
+    <h2>IUDC HEALTH LIGHTS</h2>
+    <p class="lead">One lamp per connector. Green breathes, amber blinks, red holds, dark means no connector yet.</p>
+    <ul class="iudc-health">
+      <li data-state="ok"><b>SOUND</b> mixer</li>
+      <li data-state="warn"><b>LIGHT</b> console</li>
+      <li data-state="bad"><b>STREAM</b> encoder</li>
+      <li data-state="off"><b>CAMERA</b> switcher</li>
+    </ul>
+  </section>
+
+  <section class="page door red" id="human">
+    <div class="kick">IUDC · part 3 · human keys</div>
+    <h2>HUMAN KEYS</h2>
+    <p class="lead">Never in the AI's grammar. Tap to engage, hold to release.</p>
+    <div class="keysrow">
+      <button class="human-key" data-key="hush" type="button">HUSH<small>Human only · tap</small><span class="hold"></span></button>
+      <button class="human-key" data-key="blackout" type="button">BLACKOUT<small>Human only · tap</small><span class="hold"></span></button>
+      <button class="human-key" data-key="ftb" type="button">FADE TO BLACK<small>Human only · tap</small><span class="hold"></span></button>
+    </div>
+    <p class="out" id="out">All human keys released</p>
+  </section>
+
+  <section class="page end" id="end">
+    <div class="kick">IUDC · the standard connector</div>
+    <p class="sign tri">IUDC</p>
+    <p class="lead">Every brand equal. The gear is the witness.</p>
+    <a class="go" href="./">Back to the kit</a>
+  </section>
+
+  <footer class="ovi-bot">
+    <button class="prev" aria-label="Back">BACK</button>
+    <div class="tag badge">MADE BY OVI</div>
+    <button class="next" aria-label="Next">NEXT</button>
+  </footer>
+</div>
+
+<script type="application/json" id="about">
+{
+  "title": "OVI STYLE · IUDC parts",
+  "tagline": "How an Ovi app shows its link to real gear, the honest way. From Director's Desk.",
+  "sections": [
+    {"h":"The parts","list":["IUDC SEAL: the proof tag. Only the gear's own read-back turns it green.","IUDC HEALTH LIGHTS: one lamp per connector.","HUMAN KEYS: HUSH, BLACKOUT, FADE TO BLACK. A person only, tap to engage, hold to release."]},
+    {"h":"IUDC","p":["The standard connector behind Director's Desk: one show language for every brand, each maker building its own connector to the same rules."]},
+    {"h":"How it was made","p":["Design by Ovi Demetrian.","Built with Claude."]}
+  ],
+  "links":[{"label":"The kit","url":"./"},{"label":"Director's Desk","url":"https://ovidemetrian.github.io/directors-desk/"},{"label":"iudc.io","url":"https://iudc.io"}],
+  "credit": "Design by <b>Ovi Demetrian<\/b> · built with Claude"
+}
+</script>
+<script src="pages/page-stage.js"></script>
+<script src="pages/door-numbers.js"></script>
+<script src="iudc/iudc.js"></script>
+<script src="backgrounds/neon-grid.js" defer></script>
+<script src="info-page/about.js" defer></script>
+<script>
+(function(){
+  // demo only: the seal walks from "sent" to "confirmed" as if a demo device read it back
+  var s=document.getElementById('live');
+  document.getElementById('tryBtn').addEventListener('click',function(){IUDC.seal(s,'sent');setTimeout(function(){IUDC.seal(s,'ok','✓ confirmed · demo gear')},1100)});
+  var out=document.getElementById('out'),on={};
+  document.addEventListener('human-key',function(e){on[e.detail.key]=e.detail.on;var k=Object.keys(on).filter(function(x){return on[x]});
+    out.textContent=k.length?'Engaged by a person: '+k.map(function(x){return x==='ftb'?'FADE TO BLACK':x.toUpperCase()}).join(' · '):'All human keys released'});
+  if('serviceWorker' in navigator)addEventListener('load',function(){navigator.serviceWorker.register('sw.js').catch(function(){})});
+})();
+</script>
+</body>
+</html>
