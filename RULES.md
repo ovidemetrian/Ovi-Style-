@@ -11,7 +11,7 @@
 
 **Look**
 - Push buttons: three raised keys with white text that sit level, sink only under the finger, the active one glows: dark cherry red `#74091c`, orange-to-yellow `#d97a06 → #f4b322`, dark blue `#0d2a78`. (CANDY KEYS is the round glossy version, with dark green added.)
-- Backgrounds from the kit: WARM-COOL LAVA (the common one), NEON GRID (serious / Director's Desk), TRICOLOR LAVA (Romanian), MILKDROP (the Winamp classic, with music).
+- Backgrounds from the kit: WARM-COOL LAVA (the common one), NEON GRID (serious / Director's Desk) and NEON GRID · SOFT HORIZON (its finished version, matched to Ovi's reference), TRICOLOR LAVA (Romanian), MILKDROP (the Winamp classic, with music).
 
 **Credit**
 - The badge reads MADE BY OVI (OVI STYLE BADGE). Tapping it opens the app's INFO PAGE: what it is and how it was made.

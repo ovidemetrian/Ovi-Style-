@@ -1,0 +1,4 @@
+/* NEON GRID · SOFT HORIZON: see neon-grid-soft.js */
+body{background:#02040c}
+.ovi-space{position:fixed;inset:0;z-index:0;pointer-events:none}
+.ovi-space canvas{position:absolute;inset:0;width:100%;height:100%;display:block}

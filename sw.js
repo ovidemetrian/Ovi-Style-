@@ -1,8 +1,8 @@
-const CACHE = 'ovi-style-v4';
+const CACHE = 'ovi-style-v5';
 const ASSETS = ['./', 'index.html', 'manifest.webmanifest', 'icon.svg',
   'badge/ovi-style-badge.css', 'badge/ovi-style-badge.js', 'info-page/about.js',
   'candy-keys/candy-keys.css', 'mixer-fader/mixer-fader.css', 'mixer-fader/mixer-fader.js',
-  'backgrounds/neon-grid.css', 'backgrounds/neon-grid.js', 'backgrounds/tricolor-lava.js', 'backgrounds/warm-cool-lava.css',
+  'backgrounds/neon-grid.css', 'backgrounds/neon-grid.js', 'backgrounds/neon-grid-soft.css', 'backgrounds/neon-grid-soft.js', 'backgrounds/neon-grid-soft.html', 'backgrounds/tricolor-lava.js', 'backgrounds/warm-cool-lava.css',
   'waves/horizon-waves.js', 'backgrounds/milkdrop/milkdrop.js',
   'pages.html', 'fonts/fonts.css', 'pages/ask-ai.css', 'pages/ask-ai.js', 'pages/briefing.css', 'pages/chat-script.css', 'pages/door-numbers.css', 'pages/door-numbers.js', 'pages/glass-links.css', 'pages/glass-links.js', 'pages/netscape-window.css', 'pages/netscape-window.js', 'pages/page-stage.css', 'pages/page-stage.js', 'pages/portal-clock.css', 'pages/stickers.css', 'pages/tokens.css', 'pages/tricolor.css', 'iudc.html', 'iudc/iudc.css', 'iudc/iudc.js'];
 self.addEventListener('install', e => {
