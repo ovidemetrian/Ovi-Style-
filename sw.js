@@ -1,4 +1,4 @@
-const CACHE = 'ovi-style-v5';
+const CACHE = 'ovi-style-v5-r1';
 const ASSETS = ['./', 'index.html', 'manifest.webmanifest', 'icon.svg',
   'badge/ovi-style-badge.css', 'badge/ovi-style-badge.js', 'info-page/about.js',
   'candy-keys/candy-keys.css', 'mixer-fader/mixer-fader.css', 'mixer-fader/mixer-fader.js',
@@ -10,7 +10,7 @@ self.addEventListener('install', e => {
 });
 self.addEventListener('activate', e => {
   e.waitUntil(caches.keys()
-    .then(keys => Promise.all(keys.filter(k => k !== CACHE).map(k => caches.delete(k))))
+    .then(keys => Promise.all(keys.filter(k => k.startsWith('ovi-style-v') && k !== CACHE).map(k => caches.delete(k))))
     .then(() => self.clients.claim()));
 });
 self.addEventListener('fetch', e => {
