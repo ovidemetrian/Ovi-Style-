@@ -39,6 +39,7 @@ Ovi Demetrian's shared parts for his apps: one place where each piece lives, by 
 | **HUMAN KEYS** | `iudc/` | HUSH, BLACKOUT, FADE TO BLACK: red outline, HUMAN ONLY, tap to engage, hold to release. No code can press them. | DIRECTORS-DESK |
 | **BAND SPLIT + 3D** | `audio/band-split.js` | A song split into four bands (250 / 900 / 3,500 Hz), each its own 3D source around the listener, with left/right ear meters. | SOUND-IN-SPACE |
 | **LOUDNESS STAGE** | `audio/loudness.js` | Compressor + makeup + limiter: full sound on a phone, never clips. About 17 dB louder in SOUND-IN-SPACE. | SOUND-IN-SPACE |
+| **PHOTOS** | `photos/` | The broadcast room (video wall, seating, production desk, cameras, wiring), the signed CD and the business card. Untouched copies in `original/`, improved ones in `better/`. | PORTFOLIO, résumés |
 
 Each folder has the file(s) and, where it needs markup, a `snippet.html` to paste.
 
