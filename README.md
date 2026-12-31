@@ -4,7 +4,7 @@ Ovi Demetrian's shared parts for his apps: one place where each piece lives, by 
 
 **How it works:** say *"put the **OVI STYLE BADGE** in **SOUND-IN-SPACE**"* or *"give **INSTAJAM** the **NEON GRID** with **HORIZON WAVES**"*, and the piece is taken from here, exactly as it is, and fitted into that app.
 
-**See them all live:** https://ovidemetrian.github.io/Ovi-Style-/ · page parts: https://ovidemetrian.github.io/Ovi-Style-/pages.html · IUDC parts: https://ovidemetrian.github.io/Ovi-Style-/iudc.html
+**See them all live:** https://ovidemetrian.github.io/Ovi-Style-/ · page parts: https://ovidemetrian.github.io/Ovi-Style-/pages.html · IUDC parts: https://ovidemetrian.github.io/Ovi-Style-/iudc.html · buttons: https://ovidemetrian.github.io/Ovi-Style-/rubber.html
 
 ---
 
@@ -14,6 +14,7 @@ Ovi Demetrian's shared parts for his apps: one place where each piece lives, by 
 |---|---|---|---|
 | **OVI STYLE BADGE** | `badge/` | Glass pill, top-right. Reads MADE BY OVI, slides to OVI STYLE 🫴, holds, slides back. Pull it: stretches and springs back. Tap: info page. | MAKE-IT-WAVE, SOUND-IN-SPACE |
 | **INFO PAGE** | `info-page/` | The page the badge opens: what the app is, how to use it, how it was made, links, credit. Content goes in a small block inside each app. | every PWA |
+| **RUBBER KEYS** | `rubber-keys/` | **The button standard, from Dec 31 2026.** Round rubber domes in a dark ring, set like a game pad: cherry red, yellow, dark blue, white symbol and word. They sink under the finger and the active one glows. Matching pills and slider. See it: `rubber.html` | LITTLE MELODY |
 | **CANDY KEYS** | `candy-keys/` | Round glossy 3D buttons, 1px white frame, carved ivory symbols: folder with note (load), stop, play, head turning. Colours left to right: dark green, cherry red, yellow, dark blue. Active one glows. | SOUND-IN-SPACE |
 | **MIXER FADER** | `mixer-fader/` | Mixing-desk volume fader: dark groove, amber fill, brushed-silver cap with grip lines. Horizontal or vertical. | SOUND-IN-SPACE |
 | **NEON GRID** | `backgrounds/neon-grid.*` | The Director's Desk space: endless icy tiles rolling toward you, mirrored ceiling, glowing horizon. | DIRECTORS-DESK, SOUND-IN-SPACE |

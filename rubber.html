@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>RUBBER KEYS · OVI STYLE</title>
+<meta name="description" content="Ovi Demetrian's button standard: round rubber keys in cherry red, yellow and dark blue, with pills and slider.">
+<meta name="author" content="Ovi Demetrian">
+<meta name="theme-color" content="#0d1f5c">
+<link rel="manifest" href="manifest.webmanifest">
+<link rel="icon" href="icon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="fonts/fonts.css">
+<link rel="stylesheet" href="backgrounds/warm-cool-lava.css">
+<link rel="stylesheet" href="badge/ovi-style-badge.css">
+<link rel="stylesheet" href="rubber-keys/rubber-keys.css">
+<style>
+*{box-sizing:border-box}
+body{margin:0;min-height:100vh;min-height:100svh;background:#0d1f5c;color:#fff;font:500 15px/1.4 SG,system-ui,sans-serif;display:grid;place-items:center;padding:60px 14px 24px}
+.rk,.rp{font-family:SG,system-ui,sans-serif}
+main{position:relative;z-index:1;width:min(100%,430px);background:#070b1ee6;border:1px solid #ffffff38;border-radius:24px;padding:22px;display:grid;gap:20px}
+h1{margin:0;font-size:28px;line-height:1.1}p{margin:0}
+.two{display:flex;gap:18px;align-items:center;justify-content:space-between}
+.sw{display:grid;gap:12px;flex:1;min-width:0}.sw div{display:grid;gap:4px;font-size:13px}
+.sw i{display:block;height:20px;border-radius:99px}
+.pl{display:flex;gap:10px;flex-wrap:wrap}.rs{width:100%}
+</style>
+</head>
+<body>
+<div class="ovi-warmcool" aria-hidden="true"><div class="blob a"></div><div class="blob b"></div><div class="blob c"></div><div class="rays"></div></div>
+<main>
+<div><h1>Rubber Keys</h1><p>The button standard for every app. Press them.</p></div>
+<div class="two">
+<div class="rk-pad">
+  <button type="button" class="rk rk-blu"><svg viewBox="0 0 24 24" fill="#fff" aria-hidden="true"><path d="M12 1.5l2.4 7.1L21.5 11l-7.1 2.4L12 20.500l-2.400-7.100L2.500 11l7.100-2.400z"/></svg>Idea</button>
+  <button type="button" class="rk rk-yel rk-big"><svg viewBox="0 0 24 24" fill="#fff" aria-hidden="true"><path d="M7 4.300v15.400a1 1 0 0 0 1.500.860l12.400-7.700a1 1 0 0 0 0-1.720L8.500 3.440A1 1 0 0 0 7 4.300z"/></svg>Play</button>
+  <button type="button" class="rk rk-red"><svg viewBox="0 0 24 24" fill="#fff" aria-hidden="true"><rect x="5" y="5" width="14" height="14" rx="3"/></svg>Stop</button>
+</div>
+<div class="sw">
+<div><i style="background:linear-gradient(90deg,#a51c35,#74091c 60%,#4d0511)"></i>Cherry red #74091c</div>
+<div><i style="background:linear-gradient(90deg,#ffd05e,#f0a51a 60%,#d97a06)"></i>Yellow #f0a51a</div>
+<div><i style="background:linear-gradient(90deg,#2149b4,#0d2a78 60%,#071a50)"></i>Dark blue #0d2a78</div>
+</div>
+</div>
+<div class="pl"><button type="button" class="rp" aria-pressed="true">Melody</button><button type="button" class="rp" aria-pressed="false">Sounds</button><button type="button" class="rp" aria-pressed="false">Song</button></div>
+<input type="range" class="rs" aria-label="Slider sample" value="70">
+<div class="pl"><a class="rp" href="./" style="text-decoration:none;display:inline-grid;place-items:center">Back to the kit</a></div>
+</main>
+<div id="badge" aria-hidden="true"><span class="bw"><span class="bt"><span class="b1">MADE BY&nbsp;</span><span class="b2">OVI</span><span class="b3">&nbsp;STYLE <span class="palm">🫴</span></span></span></span></div>
+<script>
+document.querySelectorAll('.rk').forEach(function(b){b.addEventListener('click',function(){var o=b.classList.contains('on');document.querySelectorAll('.rk').forEach(function(x){x.classList.remove('on')});if(!o)b.classList.add('on')})});
+document.querySelectorAll('button.rp').forEach(function(b){b.addEventListener('click',function(){document.querySelectorAll('button.rp').forEach(function(x){x.setAttribute('aria-pressed',x===b)})})});
+</script>
+<script src="badge/ovi-style-badge.js" defer></script>
+<script type="application/json" id="about">{"title":"RUBBER KEYS","tagline":"The button standard for every Ovi app.","sections":[{"h":"What it is","p":"Round rubber keys in a dark ring, in three fixed colours with white symbols and words. They sink under the finger, and the active one glows. Pills and a slider come with them."},{"h":"First used in","p":"Little Melody."}],"links":[{"label":"Little Melody","url":"https://ovidemetrian.github.io/MINI-MELODY/"}],"credit":"Design by <b>Ovi Demetrian</b> · built with Claude"}</script>
+<script src="info-page/about.js" defer></script>
+</body>
+</html>

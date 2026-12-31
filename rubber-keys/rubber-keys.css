@@ -1,0 +1,44 @@
+/* RUBBER KEYS: Ovi's button standard for every app. Round rubber domes in a dark ring, set like a game pad.
+   First used in: LITTLE MELODY (Dec 31 2026).
+
+   THE COLOURS, exactly (light at the top / main / dark at the edge), always with white symbol and white word:
+     cherry red   #a51c35 / #74091c / #4d0511
+     yellow       #ffd05e / #f0a51a / #d97a06
+     dark blue    #2149b4 / #0d2a78 / #071a50
+     quiet pill   #4a5488 / #2b3360 / #1e2549     chosen pill   #ffd873 / #f4b322 / #d98a0c with dark text #241500
+
+   ROUND KEY   <button class="rk rk-yel rk-big">svg + word</button>   colours: rk-red rk-yel rk-blu   add "on" while it is active: it glows
+   PILL        <button class="rp" aria-pressed="false">Word</button>   aria-pressed="true" is the chosen one
+   SLIDER      <input type="range" class="rs">
+   GAME PAD    wrap three round keys in <div class="rk-pad">: blue top left, yellow big on the right, red bottom left */
+:root{--ovi-red-h:#a51c35;--ovi-red:#74091c;--ovi-red-l:#4d0511;
+  --ovi-yel-h:#ffd05e;--ovi-yel:#f0a51a;--ovi-yel-l:#d97a06;
+  --ovi-blu-h:#2149b4;--ovi-blu:#0d2a78;--ovi-blu-l:#071a50}
+.rk{width:78px;height:78px;padding:0;border:0;border-radius:50%;color:#fff;font:700 14px/1 "Space Grotesk",system-ui,sans-serif;cursor:pointer;
+  display:inline-grid;place-content:center;justify-items:center;gap:6px;text-shadow:0 1px 2px #0009;-webkit-tap-highlight-color:transparent;
+  background:radial-gradient(75% 60% at 50% 20%,var(--h),var(--m) 60%,var(--l));
+  box-shadow:0 0 0 5px #060a1c,0 0 0 6px #ffffff2e,inset 0 2px 2px #ffffff4d,inset 0 -7px 10px #0007,0 9px 14px #000a;
+  transition:transform .07s,box-shadow .07s}
+.rk svg{width:22px;height:22px;filter:drop-shadow(0 1px 1px #0008)}
+.rk:active{transform:translateY(3px) scale(.955);box-shadow:0 0 0 5px #060a1c,0 0 0 6px #ffffff2e,inset 0 5px 10px #000b}
+.rk-red{--h:var(--ovi-red-h);--m:var(--ovi-red);--l:var(--ovi-red-l);--g:#d4143cb8}
+.rk-yel{--h:var(--ovi-yel-h);--m:var(--ovi-yel);--l:var(--ovi-yel-l);--g:#f4b322b8}
+.rk-blu{--h:var(--ovi-blu-h);--m:var(--ovi-blu);--l:var(--ovi-blu-l);--g:#2f6bffb8}
+.rk-big{width:94px;height:94px;font-size:16px}.rk-big svg{width:28px;height:28px}
+.rk.on{box-shadow:0 0 0 5px #060a1c,0 0 0 6px #ffe9a8,inset 0 2px 2px #ffffff80,inset 0 -7px 10px #0004,0 0 30px 8px var(--g)}
+.rk-pad{position:relative;width:172px;height:226px}
+.rk-pad .rk{position:absolute}.rk-pad .rk-blu{left:4px;top:4px}.rk-pad .rk-yel{right:2px;top:62px}.rk-pad .rk-red{left:4px;top:146px}
+.rp{min-height:38px;padding:0 16px;border:0;border-radius:99px;color:#fff;font:700 13px/1.1 "Space Grotesk",system-ui,sans-serif;cursor:pointer;-webkit-tap-highlight-color:transparent;
+  background:radial-gradient(120% 90% at 50% 12%,#4a5488,#2b3360 58%,#1e2549);
+  box-shadow:0 0 0 2px #04071699,inset 0 1.5px 1px #ffffff40,inset 0 -3px 5px #0007,0 3px 5px #0008;transition:transform .06s,box-shadow .06s}
+.rp:active{transform:translateY(2px) scale(.97);box-shadow:0 0 0 2px #04071699,inset 0 3px 6px #000a}
+.rp[aria-pressed=true]{background:radial-gradient(120% 90% at 50% 12%,#ffd873,#f4b322 55%,#d98a0c);color:#241500;
+  box-shadow:0 0 0 2px #04071699,inset 0 1.5px 1px #ffffffa0,inset 0 -3px 5px #7d430080,0 0 14px #f4b32299}
+.rp:disabled,.rk:disabled{opacity:.38;cursor:default}
+.rk:focus-visible,.rp:focus-visible{outline:3px solid #fff;outline-offset:7px}.rp:focus-visible{outline-offset:3px}
+.rs{height:34px;margin:0;background:none;-webkit-appearance:none;appearance:none}
+.rs::-webkit-slider-runnable-track{height:10px;border-radius:9px;background:#04071a;box-shadow:inset 0 2px 3px #000,0 1px 0 #ffffff33}
+.rs::-webkit-slider-thumb{-webkit-appearance:none;width:28px;height:28px;margin-top:-9px;border-radius:50%;background:radial-gradient(circle at 50% 25%,#ffd873,#f4b322 55%,#c77a08);box-shadow:0 0 0 2px #040716,inset 0 -3px 4px #7d430080,0 3px 5px #000a}
+.rs::-moz-range-track{height:10px;border-radius:9px;background:#04071a}
+.rs::-moz-range-thumb{width:28px;height:28px;border:0;border-radius:50%;background:#f4b322}
+@media(prefers-reduced-motion:reduce){.rk,.rp{transition:none}}

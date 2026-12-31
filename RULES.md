@@ -10,7 +10,7 @@
 - Square (1:1) PNG cards when a picture is needed, in lively red, yellow and blue.
 
 **Look**
-- Push buttons: three raised keys with white text that sit level, sink only under the finger, the active one glows: dark cherry red `#74091c`, orange-to-yellow `#d97a06 → #f4b322`, dark blue `#0d2a78`. (CANDY KEYS is the round glossy version, with dark green added.)
+- Buttons: **RUBBER KEYS**, for every app from now on (`rubber-keys/`). Round rubber domes in a dark ring, white symbol and word; they sink under the finger and the active one glows. Exact colours, light / main / dark: cherry red `#a51c35 / #74091c / #4d0511`, yellow `#ffd05e / #f0a51a / #d97a06`, dark blue `#2149b4 / #0d2a78 / #071a50`. Smaller buttons are the matching rubber pills. (CANDY KEYS, the glossy version, stays where it is already used.)
 - Backgrounds from the kit: WARM-COOL LAVA (the common one), NEON GRID (serious / Director's Desk) and NEON GRID · SOFT HORIZON (its finished version, matched to Ovi's reference), TRICOLOR LAVA (Romanian), MILKDROP (the Winamp classic, with music).
 
 **Credit**
