@@ -1,4 +1,4 @@
-const CACHE = 'ovi-style-v6';
+const CACHE = 'ovi-style-v7';
 const ASSETS = ['./', 'index.html', 'manifest.webmanifest', 'icon.svg',
   'badge/ovi-style-badge.css', 'badge/ovi-style-badge.js', 'info-page/about.js',
   'candy-keys/candy-keys.css', 'mixer-fader/mixer-fader.css', 'mixer-fader/mixer-fader.js',
